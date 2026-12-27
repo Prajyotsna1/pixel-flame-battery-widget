@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Pixel Flame</string>
+    <string name="widget_label">Pixel Flame Battery</string>
+    <string name="widget_description">Animated dark Nothing-Red pixel flame whose intensity and pixel count scale live with your battery level.</string>
+</resources>

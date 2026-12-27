@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/flame_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_flame_card"
+    android:clipToOutline="true">
+
+    <ViewFlipper
+        android:id="@+id/flame_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:autoStart="true"
+        android:flipInterval="140">
+
+        <ImageView android:id="@+id/flame_frame_0" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Flame frame 0" />
+        <ImageView android:id="@+id/flame_frame_1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Flame frame 1" />
+        <ImageView android:id="@+id/flame_frame_2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Flame frame 2" />
+        <ImageView android:id="@+id/flame_frame_3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Flame frame 3" />
+        <ImageView android:id="@+id/flame_frame_4" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Flame frame 4" />
+        <ImageView android:id="@+id/flame_frame_5" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Flame frame 5" />
+    </ViewFlipper>
+</FrameLayout>
